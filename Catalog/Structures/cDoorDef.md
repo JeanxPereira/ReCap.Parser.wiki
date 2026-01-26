@@ -4,6 +4,6 @@
 
 ## Structure
 | Offset | DataType | Name |
-| :--- | :--- | :--- |
-| `0x00` | `nullable` | **graphicsState_open** |
+| :-: | :- | :- |
+| `0x00` | `Nullable` | **graphicsState_open** |
 

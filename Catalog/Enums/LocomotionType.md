@@ -2,7 +2,7 @@
 
 ## Values
 | Value | Name |
-| :--- | :--- |
+| :-: | :- |
 | `0x00000000` | **pathfinding** |
 | `0x00000001` | **projectile** |
 | `0x00000002` | **ballistic** |
@@ -12,9 +12,7 @@
 | `0x00000006` | **none** |
 | `0x00000007` | **ground_roll** |
 
----
-## Reference
+> ### Reference
 > Used by:
-
-- [`Noun`](Noun)
+> [`Noun`](Noun)
 

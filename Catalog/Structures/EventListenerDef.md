@@ -4,6 +4,6 @@
 
 ## Structure
 | Offset | DataType | Name |
-| :--- | :--- | :--- |
-| `0x00` | `Array<`[`EventListenerData`](EventListenerData)`>` | **listener** |
+| :-: | :- | :- |
+| `0x00` | `Array` [`(EventListenerData)`](EventListenerData) | **listener** |
 

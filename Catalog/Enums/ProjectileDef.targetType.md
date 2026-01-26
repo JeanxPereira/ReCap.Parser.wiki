@@ -2,15 +2,13 @@
 
 ## Values
 | Value | Name |
-| :--- | :--- |
+| :-: | :- |
 | `0x00000000` | **enemies** |
 | `0x00000001` | **allies** |
 | `0x00000002` | **any** |
 | `0x00000003` | **none** |
 
----
-## Reference
+> ### Reference
 > Used by:
-
-- [`ProjectileDef`](ProjectileDef)
+> [`ProjectileDef`](ProjectileDef)
 

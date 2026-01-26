@@ -4,7 +4,7 @@
 
 ## Structure
 | Offset | DataType | Name |
-| :--- | :--- | :--- |
-| `0x00` | `float` | **x** |
-| `0x04` | `float` | **y** |
+| :-: | :- | :- |
+| `0x00` | `Float` | **x** |
+| `0x04` | `Float` | **y** |
 

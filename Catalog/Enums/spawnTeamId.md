@@ -2,7 +2,7 @@
 
 ## Values
 | Value | Name |
-| :--- | :--- |
+| :-: | :- |
 | `0x00000000` | **npc** |
 | `0x00000001` | **team 1** |
 | `0x00000002` | **team 2** |
@@ -13,9 +13,7 @@
 | `0x00000007` | **team 7** |
 | `0x00000008` | **team 8** |
 
----
-## Reference
+> ### Reference
 > Used by:
-
-- [`Noun`](Noun)
+> [`Noun`](Noun)
 

@@ -4,8 +4,8 @@
 
 ## Structure
 | Offset | DataType | Name |
-| :--- | :--- | :--- |
-| `0x00` | `Array<uint>` | **positiveChance** |
-| `0x08` | `Array<uint>` | **minorChance** |
-| `0x10` | `Array<uint>` | **majorChance** |
+| :-: | :- | :- |
+| `0x00` | `Array` `(UInt)` | **positiveChance** |
+| `0x08` | `Array` `(UInt)` | **minorChance** |
+| `0x10` | `Array` `(UInt)` | **majorChance** |
 

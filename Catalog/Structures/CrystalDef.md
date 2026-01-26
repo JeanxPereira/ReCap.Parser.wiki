@@ -4,8 +4,8 @@
 
 ## Structure
 | Offset | DataType | Name |
-| :--- | :--- | :--- |
-| `0x00` | `key` | **modifier** |
-| `0x10` | `key` | **type** |
-| `0x14` | `key` | **rarity** |
+| :-: | :- | :- |
+| `0x00` | `Key` | **modifier** |
+| `0x10` | `Key` | **type** |
+| `0x14` | `Key` | **rarity** |
 

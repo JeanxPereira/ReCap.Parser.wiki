@@ -4,9 +4,9 @@
 
 ## Structure
 | Offset | DataType | Name |
-| :--- | :--- | :--- |
-| `0x00` | `nullable` | **graphicsState_unpressed** |
-| `0x04` | `nullable` | **graphicsState_pressing** |
-| `0x08` | `nullable` | **graphicsState_pressed** |
-| `0x0C` | [`cVolumeDef`](cVolumeDef) | **volume** |
+| :-: | :- | :- |
+| `0x00` | `Nullable` | **graphicsState_unpressed** |
+| `0x04` | `Nullable` | **graphicsState_pressing** |
+| `0x08` | `Nullable` | **graphicsState_pressed** |
+| `0x0C` | [`(cVolumeDef)`](cVolumeDef) | **volume** |
 

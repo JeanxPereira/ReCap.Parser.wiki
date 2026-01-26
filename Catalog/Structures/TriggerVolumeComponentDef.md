@@ -4,6 +4,6 @@
 
 ## Structure
 | Offset | DataType | Name |
-| :--- | :--- | :--- |
-| `0x00` | `nullable` | **triggerVolume** |
+| :-: | :- | :- |
+| `0x00` | `Nullable` | **triggerVolume** |
 

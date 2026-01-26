@@ -4,8 +4,8 @@
 
 ## Structure
 | Offset | DataType | Name |
-| :--- | :--- | :--- |
-| `0x00` | `asset` | **prefab** |
-| `0x10` | `key` | **model** |
-| `0x20` | `key` | **animation** |
+| :-: | :- | :- |
+| `0x00` | `Asset` | **prefab** |
+| `0x10` | `Key` | **model** |
+| `0x20` | `Key` | **animation** |
 

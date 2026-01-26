@@ -4,6 +4,6 @@
 
 ## Structure
 | Offset | DataType | Name |
-| :--- | :--- | :--- |
-| `0x00` | `int` | **index** |
+| :-: | :- | :- |
+| `0x00` | `Int` | **index** |
 

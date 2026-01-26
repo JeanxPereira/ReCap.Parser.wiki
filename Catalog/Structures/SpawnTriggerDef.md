@@ -1,12 +1,12 @@
 # SpawnTriggerDef
-**Size:** `0x1c`
+**Size:** `0x1C`
 **Count:** `0x4`
 
 ## Structure
 | Offset | DataType | Name |
-| :--- | :--- | :--- |
-| `0x00` | `nullable` | **triggerVolume** |
-| `0x10` | `key` | **deathEvent** |
-| `0x14` | `int` | **challengeOverride** |
-| `0x18` | `int` | **waveOverride** |
+| :-: | :- | :- |
+| `0x00` | `Nullable` | **triggerVolume** |
+| `0x10` | `Key` | **deathEvent** |
+| `0x14` | `Int` | **challengeOverride** |
+| `0x18` | `Int` | **waveOverride** |
 

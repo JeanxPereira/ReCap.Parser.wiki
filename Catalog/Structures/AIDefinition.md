@@ -4,7 +4,7 @@
 
 ## Structure
 | Offset | DataType | Name |
-| :--- | :--- | :--- |
-| `0x00` | `Array<`[`cAINode`](cAINode)`>` | **ainode** |
-| `0x200` | `key` | **deathAbility** |
+| :-: | :- | :- |
+| `0x00` | `Array` [`(cAINode)`](cAINode) | **ainode** |
+| `0x200` | `Key` | **deathAbility** |
 

@@ -2,7 +2,7 @@
 
 ## Values
 | Value | Name |
-| :--- | :--- |
+| :-: | :- |
 | `0x00000000` | **none** |
 | `0x00000001` | **critter vertical** |
 | `0x00000002` | **critter horizontal** |

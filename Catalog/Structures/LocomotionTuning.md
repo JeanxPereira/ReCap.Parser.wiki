@@ -1,11 +1,11 @@
 # LocomotionTuning
-**Size:** `0xc`
+**Size:** `0xC`
 **Count:** `0x3`
 
 ## Structure
 | Offset | DataType | Name |
-| :--- | :--- | :--- |
-| `0x00` | `float` | **acceleration** |
-| `0x04` | `float` | **deceleration** |
-| `0x08` | `float` | **turnRate** |
+| :-: | :- | :- |
+| `0x00` | `Float` | **acceleration** |
+| `0x04` | `Float` | **deceleration** |
+| `0x08` | `Float` | **turnRate** |
 

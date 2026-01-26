@@ -2,7 +2,7 @@
 
 ## Values
 | Value | Name |
-| :--- | :--- |
+| :-: | :- |
 | `0x00000000` | **None** |
 | `0x0013FBB4` | **DestructibleOrnament** |
 | `0x02ADB47A` | **Obstacle** |
@@ -48,9 +48,7 @@
 | `0xFD3D2ED9` | **Grass** |
 | `0xFD487097` | **SplineCameraNode** |
 
----
-## Reference
+> ### Reference
 > Used by:
-
-- [`Noun`](Noun)
+> [`Noun`](Noun)
 
