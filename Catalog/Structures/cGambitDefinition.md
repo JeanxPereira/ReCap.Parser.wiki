@@ -5,15 +5,15 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x0C` | `key` | **condition** |
-| `0x10` | `Array<`[[`cAssetProperty`]]`>` | **conditionProps** |
-| `0x24` | `key` | **ability** |
-| `0x28` | `Array<`[[`cAssetProperty`]]`>` | **abilityProps** |
-| `0x30` | `bool` | **randomizeCooldown** |
+| `0x0C` | `Key` | **condition** |
+| `0x10` | `Array(`[[`cAssetProperty`|cAssetProperty]]`)` | **conditionProps** |
+| `0x24` | `Key` | **ability** |
+| `0x28` | `Array(`[[`cAssetProperty`|cAssetProperty]]`)` | **abilityProps** |
+| `0x30` | `Bool` | **randomizeCooldown** |
 
 ---
 ## Reference
 > Used by:
 
-- [[`Phase`]]
+- [[`Phase`|Phase]]
 

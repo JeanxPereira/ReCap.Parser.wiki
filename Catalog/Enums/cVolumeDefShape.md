@@ -12,5 +12,5 @@
 ## Reference
 > Used by:
 
-- [[`cVolumeDef`]]
+- [[`cVolumeDef`|cVolumeDef]]
 

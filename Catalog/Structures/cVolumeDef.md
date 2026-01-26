@@ -5,17 +5,17 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x00` | `Enum<`[[`cVolumeDefShape`]]`>` | **shape** |
-| `0x04` | `float` | **boxWidth** |
-| `0x08` | `float` | **boxLength** |
-| `0x0C` | `float` | **boxHeight** |
-| `0x10` | `float` | **sphereRadius** |
-| `0x14` | `float` | **capsuleHeight** |
-| `0x18` | `float` | **capsuleRadius** |
+| `0x00` | `Enum<`[[`cVolumeDefShape`|cVolumeDefShape]]`>` | **shape** |
+| `0x04` | `Float` | **boxWidth** |
+| `0x08` | `Float` | **boxLength** |
+| `0x0C` | `Float` | **boxHeight** |
+| `0x10` | `Float` | **sphereRadius** |
+| `0x14` | `Float` | **capsuleHeight** |
+| `0x18` | `Float` | **capsuleRadius** |
 
 ---
 ## Reference
 > Used by:
 
-- [[`cPressureSwitchDef`]]
+- [[`cPressureSwitchDef`|cPressureSwitchDef]]
 

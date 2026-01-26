@@ -12,5 +12,5 @@
 ## Reference
 > Used by:
 
-- [[`ProjectileDef`]]
+- [[`ProjectileDef`|ProjectileDef]]
 

@@ -5,14 +5,14 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x00` | `uint` | **GUID** |
-| `0x04` | `char` | **name** |
-| `0x54` | `uint` | **type** |
-| `0x58` | `char` | **value** |
+| `0x00` | `UInt` | **GUID** |
+| `0x04` | `Char` | **name** |
+| `0x54` | `UInt` | **type** |
+| `0x58` | `Char` | **value** |
 
 ---
 ## Reference
 > Used by:
 
-- [[`cGambitDefinition`]]
+- [[`cGambitDefinition`|cGambitDefinition]]
 

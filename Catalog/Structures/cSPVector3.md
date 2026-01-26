@@ -5,15 +5,15 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x00` | `float` | **x** |
-| `0x04` | `float` | **y** |
-| `0x08` | `float` | **z** |
+| `0x00` | `Float` | **x** |
+| `0x04` | `Float` | **y** |
+| `0x08` | `Float` | **z** |
 
 ---
 ## Reference
 > Used by:
 
-- [[`cSPBoundingBox`]]
-- [[`cThumbnailCaptureParameters`]]
-- [[`TriggerVolumeDef`]]
+- [[`cSPBoundingBox`|cSPBoundingBox]]
+- [[`cThumbnailCaptureParameters`|cThumbnailCaptureParameters]]
+- [[`TriggerVolumeDef`|TriggerVolumeDef]]
 
