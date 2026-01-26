@@ -15,5 +15,5 @@
 ## Reference
 > Used by:
 
-- [[`AIDefinition`|AIDefinition]]
+- [`AIDefinition`](AIDefinition)
 

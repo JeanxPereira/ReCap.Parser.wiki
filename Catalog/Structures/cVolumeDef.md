@@ -5,7 +5,7 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x00` | `Enum<`[[`cVolumeDefShape`|cVolumeDefShape]]`>` | **shape** |
+| `0x00` | `Enum<`[`cVolumeDefShape`](cVolumeDefShape)`>` | **shape** |
 | `0x04` | `float` | **boxWidth** |
 | `0x08` | `float` | **boxLength** |
 | `0x0C` | `float` | **boxHeight** |
@@ -17,5 +17,5 @@
 ## Reference
 > Used by:
 
-- [[`cPressureSwitchDef`|cPressureSwitchDef]]
+- [`cPressureSwitchDef`](cPressureSwitchDef)
 

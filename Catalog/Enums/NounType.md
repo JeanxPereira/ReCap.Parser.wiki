@@ -52,5 +52,5 @@
 ## Reference
 > Used by:
 
-- [[`Noun`|Noun]]
+- [`Noun`](Noun)
 

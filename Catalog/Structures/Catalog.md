@@ -5,5 +5,5 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x00` | `Array<`[[`CatalogEntry`|CatalogEntry]]`>` | **entries** |
+| `0x00` | `Array<`[`CatalogEntry`](CatalogEntry)`>` | **entries** |
 

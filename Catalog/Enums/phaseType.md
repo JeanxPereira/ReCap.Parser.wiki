@@ -11,5 +11,5 @@
 ## Reference
 > Used by:
 
-- [[`Phase`|Phase]]
+- [`Phase`](Phase)
 
