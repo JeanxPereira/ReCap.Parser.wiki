@@ -5,12 +5,12 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x00` | [`cSPVector3`](../Structures/cSPVector3) | **min** |
-| `0x0C` | [`cSPVector3`](../Structures/cSPVector3) | **max** |
+| `0x00` | [`cSPVector3`](Catalog/Structures/cSPVector3) | **min** |
+| `0x0C` | [`cSPVector3`](Catalog/Structures/cSPVector3) | **max** |
 
 ---
 ## Reference
 > Used by:
 
-- [`Noun`](../Structures/Noun)
+- [`Noun`](Catalog/Structures/Noun)
 

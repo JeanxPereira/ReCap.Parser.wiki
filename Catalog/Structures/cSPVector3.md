@@ -13,7 +13,7 @@
 ## Reference
 > Used by:
 
-- [`cSPBoundingBox`](../Structures/cSPBoundingBox)
-- [`cThumbnailCaptureParameters`](../Structures/cThumbnailCaptureParameters)
-- [`TriggerVolumeDef`](../Structures/TriggerVolumeDef)
+- [`cSPBoundingBox`](Catalog/Structures/cSPBoundingBox)
+- [`cThumbnailCaptureParameters`](Catalog/Structures/cThumbnailCaptureParameters)
+- [`TriggerVolumeDef`](Catalog/Structures/TriggerVolumeDef)
 

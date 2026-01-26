@@ -11,5 +11,5 @@
 ## Reference
 > Used by:
 
-- [`Phase`](../Structures/Phase)
+- [`Phase`](Catalog/Structures/Phase)
 

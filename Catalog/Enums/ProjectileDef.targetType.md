@@ -12,5 +12,5 @@
 ## Reference
 > Used by:
 
-- [`ProjectileDef`](../Structures/ProjectileDef)
+- [`ProjectileDef`](Catalog/Structures/ProjectileDef)
 

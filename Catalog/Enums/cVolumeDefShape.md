@@ -12,5 +12,5 @@
 ## Reference
 > Used by:
 
-- [`cVolumeDef`](../Structures/cVolumeDef)
+- [`cVolumeDef`](Catalog/Structures/cVolumeDef)
 

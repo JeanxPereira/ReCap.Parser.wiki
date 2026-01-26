@@ -20,5 +20,5 @@
 ## Reference
 > Used by:
 
-- [`Noun`](../Structures/Noun)
+- [`Noun`](Catalog/Structures/Noun)
 

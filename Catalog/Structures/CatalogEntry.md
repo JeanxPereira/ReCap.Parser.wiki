@@ -17,5 +17,5 @@
 ## Reference
 > Used by:
 
-- [`Catalog`](../Structures/Catalog)
+- [`Catalog`](Catalog/Structures/Catalog)
 

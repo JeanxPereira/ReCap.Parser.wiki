@@ -5,7 +5,7 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x00` | [`Enum<CollisionShape>`](../Enums/CollisionShape) | **shape** |
+| `0x00` | [`Enum<CollisionShape>`](Catalog/Enums/CollisionShape) | **shape** |
 | `0x04` | `float` | **boxWidth** |
 | `0x08` | `float` | **boxHeight** |
 | `0x0C` | `float` | **boxDepth** |

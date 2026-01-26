@@ -5,5 +5,5 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x00` | `Array<`[`cGameObjectGfxStateData`](../Structures/cGameObjectGfxStateData)`>` | **state** |
+| `0x00` | `Array<`[`cGameObjectGfxStateData`](Catalog/Structures/cGameObjectGfxStateData)`>` | **state** |
 

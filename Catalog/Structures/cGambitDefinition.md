@@ -6,14 +6,14 @@
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
 | `0x0C` | `key` | **condition** |
-| `0x10` | `Array<`[`cAssetProperty`](../Structures/cAssetProperty)`>` | **conditionProps** |
+| `0x10` | `Array<`[`cAssetProperty`](Catalog/Structures/cAssetProperty)`>` | **conditionProps** |
 | `0x24` | `key` | **ability** |
-| `0x28` | `Array<`[`cAssetProperty`](../Structures/cAssetProperty)`>` | **abilityProps** |
+| `0x28` | `Array<`[`cAssetProperty`](Catalog/Structures/cAssetProperty)`>` | **abilityProps** |
 | `0x30` | `bool` | **randomizeCooldown** |
 
 ---
 ## Reference
 > Used by:
 
-- [`Phase`](../Structures/Phase)
+- [`Phase`](Catalog/Structures/Phase)
 

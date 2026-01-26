@@ -11,13 +11,13 @@
 | `0x30` | `nullable` | **events** |
 | `0x34` | `bool` | **useGameObjectDimensions** |
 | `0x35` | `bool` | **isKinematic** |
-| `0x38` | [`Enum<TriggerShape>`](../Enums/TriggerShape) | **shape** |
-| `0x3C` | [`cSPVector3`](../Structures/cSPVector3) | **offset** |
+| `0x38` | [`Enum<TriggerShape>`](Catalog/Enums/TriggerShape) | **shape** |
+| `0x3C` | [`cSPVector3`](Catalog/Structures/cSPVector3) | **offset** |
 | `0x48` | `float` | **timeToActivate** |
 | `0x4C` | `bool` | **persistentTimer** |
 | `0x4D` | `bool` | **triggerOnceOnly** |
 | `0x4E` | `bool` | **triggerIfNotBeaten** |
-| `0x50` | [`Enum<TriggerActivationType>`](../Enums/TriggerActivationType) | **triggerActivationType** |
+| `0x50` | [`Enum<TriggerActivationType>`](Catalog/Enums/TriggerActivationType) | **triggerActivationType** |
 | `0x54` | `charptr` | **luaCallbackOnEnter** |
 | `0x58` | `charptr` | **luaCallbackOnExit** |
 | `0x5C` | `charptr` | **luaCallbackOnStay** |

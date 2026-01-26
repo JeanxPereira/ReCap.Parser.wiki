@@ -5,5 +5,5 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x00` | `Array<`[`EventListenerData`](../Structures/EventListenerData)`>` | **listener** |
+| `0x00` | `Array<`[`EventListenerData`](Catalog/Structures/EventListenerData)`>` | **listener** |
 

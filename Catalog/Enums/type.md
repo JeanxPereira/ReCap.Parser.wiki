@@ -10,5 +10,5 @@
 ## Reference
 > Used by:
 
-- [`AudioTriggerDef`](../Structures/AudioTriggerDef)
+- [`AudioTriggerDef`](Catalog/Structures/AudioTriggerDef)
 

@@ -14,5 +14,5 @@
 ## Reference
 > Used by:
 
-- [`cGambitDefinition`](../Structures/cGambitDefinition)
+- [`cGambitDefinition`](Catalog/Structures/cGambitDefinition)
 
