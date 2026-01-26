@@ -1,9 +1,7 @@
 ## Base
-
-* **[Home](https://github.com/JeanxPereira/ReCap.Parser/wiki/Home)**
+* **[Home](https://github.com/JeanxPereira/ReCap.Parser/wiki/Home )**
 
 ## Catalog Assets
-
   * **Structures**
     * [[AffixTuning]]
     * [[AIDefinition]]
@@ -44,7 +42,6 @@
     * [[TriggerVolumeComponentDef]]
     * [[TriggerVolumeDef]]
     * [[TriggerVolumeEvents]]
-
   * **Enums**
     * [[CollisionShape]]
     * [[cVolumeDefShape]]

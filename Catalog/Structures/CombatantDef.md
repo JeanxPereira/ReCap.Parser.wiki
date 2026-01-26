@@ -5,5 +5,5 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x0C` | `Key` | **deathEvent** |
+| `0x0C` | `key` | **deathEvent** |
 

@@ -6,8 +6,8 @@
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
 | `0x00` | `Enum<`[[`CollisionShape`|CollisionShape]]`>` | **shape** |
-| `0x04` | `Float` | **boxWidth** |
-| `0x08` | `Float` | **boxHeight** |
-| `0x0C` | `Float` | **boxDepth** |
-| `0x10` | `Float` | **sphereRadius** |
+| `0x04` | `float` | **boxWidth** |
+| `0x08` | `float` | **boxHeight** |
+| `0x0C` | `float` | **boxDepth** |
+| `0x10` | `float` | **sphereRadius** |
 

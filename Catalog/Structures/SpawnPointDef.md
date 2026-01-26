@@ -6,5 +6,5 @@
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
 | `0x00` | `Enum<`[[`SpawnPointDef.sectionType`|SpawnPointDef.sectionType]]`>` | **sectionType** |
-| `0x04` | `Bool` | **activatesSpike** |
+| `0x04` | `bool` | **activatesSpike** |
 

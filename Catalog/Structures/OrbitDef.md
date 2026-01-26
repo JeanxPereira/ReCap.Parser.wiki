@@ -5,7 +5,7 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x00` | `Float` | **orbitHeight** |
-| `0x04` | `Float` | **orbitRadius** |
-| `0x08` | `Float` | **orbitSpeed** |
+| `0x00` | `float` | **orbitHeight** |
+| `0x04` | `float` | **orbitRadius** |
+| `0x08` | `float` | **orbitSpeed** |
 

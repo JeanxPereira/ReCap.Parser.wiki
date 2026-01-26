@@ -5,9 +5,9 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x00` | `Key` | **event** |
-| `0x1C` | `Key` | **callback** |
-| `0x24` | `CharPtr` | **luaCallback** |
+| `0x00` | `key` | **event** |
+| `0x1C` | `key` | **callback** |
+| `0x24` | `charptr` | **luaCallback** |
 
 ---
 ## Reference

@@ -6,11 +6,11 @@
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
 | `0x00` | `Enum<`[[`type`|type]]`>` | **type** |
-| `0x10` | `Key` | **sound** |
-| `0x14` | `Bool` | **bIs3D** |
-| `0x15` | `Bool` | **retrigger** |
-| `0x16` | `Bool` | **hardStop** |
-| `0x17` | `Bool` | **isVoiceover** |
-| `0x18` | `Float` | **voiceLifetime** |
-| `0x1C` | `Nullable` | **triggerVolume** |
+| `0x10` | `key` | **sound** |
+| `0x14` | `bool` | **bIs3D** |
+| `0x15` | `bool` | **retrigger** |
+| `0x16` | `bool` | **hardStop** |
+| `0x17` | `bool` | **isVoiceover** |
+| `0x18` | `float` | **voiceLifetime** |
+| `0x1C` | `nullable` | **triggerVolume** |
 

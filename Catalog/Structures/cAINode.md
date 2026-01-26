@@ -5,11 +5,11 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x00` | `Asset` | **mpPhaseData** |
-| `0x04` | `Asset` | **mpConditionData** |
-| `0x0C` | `Int` | **nodeX** |
-| `0x10` | `Int` | **nodeY** |
-| `0x14` | `Array<Int>` | **output** |
+| `0x00` | `asset` | **mpPhaseData** |
+| `0x04` | `asset` | **mpConditionData** |
+| `0x0C` | `int` | **nodeX** |
+| `0x10` | `int` | **nodeY** |
+| `0x14` | `Array<int>` | **output** |
 
 ---
 ## Reference
