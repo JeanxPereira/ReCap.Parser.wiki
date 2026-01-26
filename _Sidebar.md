@@ -1,8 +1,9 @@
-* [[Home]]
+## Base
 
-### API Reference
+* **[Home](https://github.com/JeanxPereira/ReCap.Parser/wiki/Home)**
 
-* [[Catalog]]
+## Catalog Assets
+
   * **Structures**
     * [[AffixTuning]]
     * [[AIDefinition]]
