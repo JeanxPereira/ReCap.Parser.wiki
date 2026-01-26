@@ -13,5 +13,5 @@
 ## Reference
 > Used by:
 
-- [`EventListenerDef`](Catalog/Structures/EventListenerDef)
+- [[`EventListenerDef`]]
 

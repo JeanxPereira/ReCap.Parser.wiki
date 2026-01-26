@@ -15,5 +15,5 @@
 ## Reference
 > Used by:
 
-- [`AIDefinition`](Catalog/Structures/AIDefinition)
+- [[`AIDefinition`]]
 

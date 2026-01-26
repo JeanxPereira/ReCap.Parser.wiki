@@ -12,5 +12,5 @@
 ## Reference
 > Used by:
 
-- [`SpawnPointDef`](Catalog/Structures/SpawnPointDef)
+- [[`SpawnPointDef`]]
 

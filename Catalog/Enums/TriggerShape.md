@@ -11,5 +11,5 @@
 ## Reference
 > Used by:
 
-- [`TriggerVolumeDef`](Catalog/Structures/TriggerVolumeDef)
+- [[`TriggerVolumeDef`]]
 

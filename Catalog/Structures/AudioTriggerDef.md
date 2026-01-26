@@ -5,7 +5,7 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x00` | [`Enum<type>`](Catalog/Enums/type) | **type** |
+| `0x00` | `Enum<`[[`type`]]`>` | **type** |
 | `0x10` | `key` | **sound** |
 | `0x14` | `bool` | **bIs3D** |
 | `0x15` | `bool` | **retrigger** |

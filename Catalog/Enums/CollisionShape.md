@@ -10,5 +10,5 @@
 ## Reference
 > Used by:
 
-- [`CollisionVolumeDef`](Catalog/Structures/CollisionVolumeDef)
+- [[`CollisionVolumeDef`]]
 

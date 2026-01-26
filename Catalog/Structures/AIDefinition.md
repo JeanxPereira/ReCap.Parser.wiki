@@ -5,6 +5,6 @@
 ## Structure
 | Offset | DataType | Name |
 | :--- | :--- | :--- |
-| `0x00` | `Array<`[`cAINode`](Catalog/Structures/cAINode)`>` | **ainode** |
+| `0x00` | `Array<`[[`cAINode`]]`>` | **ainode** |
 | `0x200` | `key` | **deathAbility** |
 

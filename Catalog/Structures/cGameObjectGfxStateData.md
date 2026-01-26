@@ -15,5 +15,5 @@
 ## Reference
 > Used by:
 
-- [`cGameObjectGfxStates`](Catalog/Structures/cGameObjectGfxStates)
+- [[`cGameObjectGfxStates`]]
 

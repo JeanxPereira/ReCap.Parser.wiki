@@ -7,5 +7,5 @@
 | :--- | :--- | :--- |
 | `0x00` | `nullable` | **creatureCollisionVolume** |
 | `0x04` | `nullable` | **otherCollisionVolume** |
-| `0x08` | [`Enum<ProjectileDef.targetType>`](Catalog/Enums/ProjectileDef.targetType) | **targetType** |
+| `0x08` | `Enum<`[[`ProjectileDef.targetType`]]`>` | **targetType** |
 
