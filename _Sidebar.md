@@ -1,18 +1,9 @@
-<h3>
-  <img
-    src="https://raw.githubusercontent.com/JeanxPereira/ReCap.Parser/refs/heads/main/.github/icon.png"
-    width="32"
-    align="center"
-  />
-  Darkspore AssetData
-</h3>
-
-
 ## Base
 * **[Home](https://github.com/JeanxPereira/ReCap.Parser/wiki/Home )**
 
 ## Catalog Assets
   * **Structures**
+    * [[ability]]
     * [[AffixTuning]]
     * [[AIDefinition]]
     * [[AudioTriggerDef]]
@@ -31,7 +22,6 @@
     * [[CrystalDef]]
     * [[cSPBoundingBox]]
     * [[cSPVector2]]
-    * [[cSPVector3]]
     * [[cSwitchDef]]
     * [[cThumbnailCaptureParameters]]
     * [[cVolumeDef]]

@@ -5,8 +5,8 @@
 ## Structure
 | Offset | DataType | Name |
 | :-: | :- | :- |
-| `0x00` | [`(cSPVector3)`](cSPVector3) | **min** |
-| `0x0C` | [`(cSPVector3)`](cSPVector3) | **max** |
+| `0x00` | `Vector3` | **min** |
+| `0x0C` | `Vector3` | **max** |
 
 > ### Reference
 > Used by:

@@ -5,7 +5,7 @@
 ## Structure
 | Offset | DataType | Name |
 | :-: | :- | :- |
-| `0x00` | `Array` `(UInt)` | **positiveChance** |
-| `0x08` | `Array` `(UInt)` | **minorChance** |
-| `0x10` | `Array` `(UInt)` | **majorChance** |
+| `0x00` | `Array` `(UInt32)` | **positiveChance** |
+| `0x08` | `Array` `(UInt32)` | **minorChance** |
+| `0x10` | `Array` `(UInt32)` | **majorChance** |
 

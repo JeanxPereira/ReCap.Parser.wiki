@@ -12,7 +12,7 @@
 | `0x34` | `Bool` | **useGameObjectDimensions** |
 | `0x35` | `Bool` | **isKinematic** |
 | `0x38` | `Enum` [`(TriggerShape)`](TriggerShape) | **shape** |
-| `0x3C` | [`(cSPVector3)`](cSPVector3) | **offset** |
+| `0x3C` | `Vector3` | **offset** |
 | `0x48` | `Float` | **timeToActivate** |
 | `0x4C` | `Bool` | **persistentTimer** |
 | `0x4D` | `Bool` | **triggerOnceOnly** |
