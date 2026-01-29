@@ -20,16 +20,16 @@
 | `0x60` | `Key` | **voice** |
 | `0x70` | `Key` | **foot** |
 | `0x80` | `Key` | **flightSound** |
-| `0x84` | `Nullable` | **gfxStates** |
-| `0x88` | `Nullable` | **doorDef** |
-| `0x8C` | `Nullable` | **switchDef** |
-| `0x90` | `Nullable` | **pressureSwitchDef** |
-| `0x94` | `Nullable` | **crystalDef** |
+| `0x84` | `Nullable` [`(cGameObjectGfxStates)`](cGameObjectGfxStates) | **gfxStates** |
+| `0x88` | `Nullable` [`(cDoorDef)`](cDoorDef) | **doorDef** |
+| `0x8C` | `Nullable` [`(cSwitchDef)`](cSwitchDef) | **switchDef** |
+| `0x90` | `Nullable` [`(cPressureSwitchDef)`](cPressureSwitchDef) | **pressureSwitchDef** |
+| `0x94` | `Nullable` [`(CrystalDef)`](CrystalDef) | **crystalDef** |
 | `0x98` | `UInt64` | **assetId** |
 | `0xA0` | `Asset` | **npcClassData** |
 | `0xA4` | `Asset` | **playerClassData** |
 | `0xA8` | `Asset` | **characterAnimationData** |
-| `0xAC` | `Nullable` | **creatureThumbnailData** |
+| `0xAC` | `Nullable` [`(cThumbnailCaptureParameters)`](cThumbnailCaptureParameters) | **creatureThumbnailData** |
 | `0xB0` | `Array` `(UInt64)` | **eliteAssetIds** |
 | `0xB8` | `Enum` [`(PhysicsType)`](PhysicsType) | **physicsType** |
 | `0xBC` | `Float` | **density** |
@@ -50,10 +50,10 @@
 | `0xF4` | `CharPtr` | **startFnNamespace** |
 | `0xF8` | `CharPtr` | **endFnNamespace** |
 | `0xFC` | [`(SharedComponentData)`](SharedComponentData) | **componentData** |
-| `0x124` | `Nullable` | **triggerVolume** |
-| `0x128` | `Nullable` | **projectile** |
-| `0x12C` | `Nullable` | **orbit** |
-| `0x130` | `Nullable` | **locomotionTuning** |
+| `0x124` | `Nullable` [`(TriggerVolumeDef)`](TriggerVolumeDef) | **triggerVolume** |
+| `0x128` | `Nullable` [`(ProjectileDef)`](ProjectileDef) | **projectile** |
+| `0x12C` | `Nullable` [`(OrbitDef)`](OrbitDef) | **orbit** |
+| `0x130` | `Nullable` [`(LocomotionTuning)`](LocomotionTuning) | **locomotionTuning** |
 | `0x134` | `Asset` | **gravityData** |
 | `0x144` | `Key` | **toonType** |
 | `0x148` | `Bool` | **isFlora** |

@@ -9,3 +9,7 @@
 | `0x04` | `Float` | **orbitRadius** |
 | `0x08` | `Float` | **orbitSpeed** |
 
+> ### Reference
+> Used by:
+> [`Noun`](Noun)
+

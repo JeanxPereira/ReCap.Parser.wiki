@@ -11,3 +11,7 @@
 | `0x0C` | `Float` | **transitionRate** |
 | `0x10` | `Float` | **duration** |
 
+> ### Reference
+> Used by:
+> [`cLabsMarker`](cLabsMarker)
+

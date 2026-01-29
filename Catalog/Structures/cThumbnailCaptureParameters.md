@@ -21,3 +21,7 @@
 | `0x00` | `Float` | **mouseCameraRoll** |
 | `0x00` | `UInt32` | **poseAnimID** |
 
+> ### Reference
+> Used by:
+> [`Noun`](Noun)
+

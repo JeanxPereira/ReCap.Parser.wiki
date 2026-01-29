@@ -12,5 +12,9 @@
 | `0x16` | `Bool` | **hardStop** |
 | `0x17` | `Bool` | **isVoiceover** |
 | `0x18` | `Float` | **voiceLifetime** |
-| `0x1C` | `Nullable` | **triggerVolume** |
+| `0x1C` | `Nullable` [`(TriggerVolumeDef)`](TriggerVolumeDef) | **triggerVolume** |
+
+> ### Reference
+> Used by:
+> [`SharedComponentData`](SharedComponentData)
 

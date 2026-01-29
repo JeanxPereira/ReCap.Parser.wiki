@@ -7,3 +7,7 @@
 | :-: | :- | :- |
 | `0x00` | `Array` [`(EventListenerData)`](EventListenerData) | **listener** |
 
+> ### Reference
+> Used by:
+> [`SharedComponentData`](SharedComponentData)
+

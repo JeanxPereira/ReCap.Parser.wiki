@@ -5,5 +5,9 @@
 ## Structure
 | Offset | DataType | Name |
 | :-: | :- | :- |
-| `0x00` | `Nullable` | **graphicsState_open** |
+| `0x00` | `Nullable` [`(cNewGfxState)`](cNewGfxState) | **graphicsState_open** |
+
+> ### Reference
+> Used by:
+> [`Noun`](Noun)
 

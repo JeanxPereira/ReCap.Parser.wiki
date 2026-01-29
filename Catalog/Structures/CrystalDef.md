@@ -9,3 +9,7 @@
 | `0x10` | `Key` | **type** |
 | `0x14` | `Key` | **rarity** |
 
+> ### Reference
+> Used by:
+> [`Noun`](Noun)
+

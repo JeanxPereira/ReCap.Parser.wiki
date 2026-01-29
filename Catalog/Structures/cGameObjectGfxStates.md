@@ -7,3 +7,7 @@
 | :-: | :- | :- |
 | `0x00` | `Array` [`(cGameObjectGfxStateData)`](cGameObjectGfxStateData) | **state** |
 
+> ### Reference
+> Used by:
+> [`Noun`](Noun)
+

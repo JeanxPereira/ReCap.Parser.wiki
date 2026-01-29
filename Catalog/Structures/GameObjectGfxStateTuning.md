@@ -9,3 +9,7 @@
 | `0x10` | `Float` | **animationStartTime** |
 | `0x14` | `Float` | **animationRate** |
 
+> ### Reference
+> Used by:
+> [`SharedComponentData`](SharedComponentData)
+

@@ -25,3 +25,7 @@
 | `0x50` | `Vector3` | **wind_pivot_rot** |
 | `0x5C` | `Float` | **wind_flex** |
 
+> ### Reference
+> Used by:
+> [`cLabsMarker`](cLabsMarker)
+

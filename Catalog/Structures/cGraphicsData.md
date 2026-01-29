@@ -88,3 +88,7 @@
 | `0x510` | `Float` | **inner_radius** |
 | `0x514` | `Bool` | **display_volume** |
 
+> ### Reference
+> Used by:
+> [`cLabsMarker`](cLabsMarker)
+

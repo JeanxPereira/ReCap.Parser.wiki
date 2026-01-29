@@ -8,3 +8,7 @@
 | `0x00` | `Enum` [`(SpawnPointDef.sectionType)`](SpawnPointDef.sectionType) | **sectionType** |
 | `0x04` | `Bool` | **activatesSpike** |
 
+> ### Reference
+> Used by:
+> [`SharedComponentData`](SharedComponentData)
+

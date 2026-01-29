@@ -11,3 +11,7 @@
 | `0x0C` | `Array` [`(DirectorClass)`](DirectorClass) | **agent** |
 | `0x10` | `Array` [`(DirectorClass)`](DirectorClass) | **captain** |
 
+> ### Reference
+> Used by:
+> [`Level`](Level)
+

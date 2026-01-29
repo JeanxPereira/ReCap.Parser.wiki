@@ -5,7 +5,11 @@
 ## Structure
 | Offset | DataType | Name |
 | :-: | :- | :- |
-| `0x00` | `Nullable` | **creatureCollisionVolume** |
-| `0x04` | `Nullable` | **otherCollisionVolume** |
+| `0x00` | `Nullable` [`(CollisionVolumeDef)`](CollisionVolumeDef) | **creatureCollisionVolume** |
+| `0x04` | `Nullable` [`(CollisionVolumeDef)`](CollisionVolumeDef) | **otherCollisionVolume** |
 | `0x08` | `Enum` [`(ProjectileDef.targetType)`](ProjectileDef.targetType) | **targetType** |
+
+> ### Reference
+> Used by:
+> [`Noun`](Noun)
 

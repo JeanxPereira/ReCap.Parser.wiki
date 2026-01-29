@@ -7,3 +7,7 @@
 | :-: | :- | :- |
 | `0x00` | `Int` | **index** |
 
+> ### Reference
+> Used by:
+> [`SharedComponentData`](SharedComponentData)
+

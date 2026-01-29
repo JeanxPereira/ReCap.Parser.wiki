@@ -26,22 +26,22 @@
 | `0x52` | `Bool` | **ignoreOnPC** |
 | `0x53` | `Bool` | **highSpecOnly** |
 | `0x54` | `UInt32` | **targetMarkerId** |
-| `0x58` | `Nullable` | **volumeDef** |
-| `0x5C` | `Nullable` | **pointLightData** |
-| `0x60` | `Nullable` | **spotLightData** |
-| `0x64` | `Nullable` | **lineLightData** |
-| `0x68` | `Nullable` | **parallelLightData** |
-| `0x70` | `Nullable` | **graphicsData** |
-| `0x74` | `Nullable` | **cameraComponentData** |
-| `0x78` | `Nullable` | **animatorData** |
-| `0x7C` | `Nullable` | **animatedData** |
-| `0x80` | `Nullable` | **decalData** |
-| `0x84` | `Nullable` | **waterData** |
-| `0x88` | `Nullable` | **grassData** |
-| `0x8C` | `Nullable` | **mapCameraData** |
-| `0x90` | `Nullable` | **occluderData** |
-| `0x94` | `Nullable` | **splineCameraData** |
-| `0x98` | `Nullable` | **splineCameraNodeData** |
+| `0x58` | `Nullable` [`(cVolumeDef)`](cVolumeDef) | **volumeDef** |
+| `0x5C` | `Nullable` [`(cPointLightData)`](cPointLightData) | **pointLightData** |
+| `0x60` | `Nullable` [`(cSpotLightData)`](cSpotLightData) | **spotLightData** |
+| `0x64` | `Nullable` [`(cLineLightData)`](cLineLightData) | **lineLightData** |
+| `0x68` | `Nullable` [`(cParallelLightData)`](cParallelLightData) | **parallelLightData** |
+| `0x70` | `Nullable` [`(cGraphicsData)`](cGraphicsData) | **graphicsData** |
+| `0x74` | `Nullable` [`(cCameraComponentData)`](cCameraComponentData) | **cameraComponentData** |
+| `0x78` | `Nullable` [`(cAnimatorData)`](cAnimatorData) | **animatorData** |
+| `0x7C` | `Nullable` [`(cAnimatedData)`](cAnimatedData) | **animatedData** |
+| `0x80` | `Nullable` [`(cDecalData)`](cDecalData) | **decalData** |
+| `0x84` | `Nullable` [`(cWaterData)`](cWaterData) | **waterData** |
+| `0x88` | `Nullable` [`(cGrassData)`](cGrassData) | **grassData** |
+| `0x8C` | `Nullable` [`(cMapCameraData)`](cMapCameraData) | **mapCameraData** |
+| `0x90` | `Nullable` [`(cOccluderData)`](cOccluderData) | **occluderData** |
+| `0x94` | `Nullable` [`(cSplineCameraData)`](cSplineCameraData) | **splineCameraData** |
+| `0x98` | `Nullable` [`(cSplineCameraNodeData)`](cSplineCameraNodeData) | **splineCameraNodeData** |
 | `0x9C` | [`(SharedComponentData)`](SharedComponentData) | **componentData** |
 
 > ### Reference

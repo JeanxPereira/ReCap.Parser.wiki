@@ -5,8 +5,12 @@
 ## Structure
 | Offset | DataType | Name |
 | :-: | :- | :- |
-| `0x00` | `Nullable` | **triggerVolume** |
+| `0x00` | `Nullable` [`(TriggerVolumeDef)`](TriggerVolumeDef) | **triggerVolume** |
 | `0x10` | `Key` | **deathEvent** |
 | `0x14` | `Int` | **challengeOverride** |
 | `0x18` | `Int` | **waveOverride** |
+
+> ### Reference
+> Used by:
+> [`SharedComponentData`](SharedComponentData)
 

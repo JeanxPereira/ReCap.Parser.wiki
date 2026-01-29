@@ -19,3 +19,7 @@
 | `0x4C` | `Float` | **inner_radius** |
 | `0x50` | `Enum` [`(cParallelLightData.shadowed)`](cParallelLightData.shadowed) | **shadowed** |
 
+> ### Reference
+> Used by:
+> [`cLabsMarker`](cLabsMarker)
+

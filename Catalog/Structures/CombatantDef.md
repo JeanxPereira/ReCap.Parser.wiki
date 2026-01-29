@@ -7,3 +7,7 @@
 | :-: | :- | :- |
 | `0x0C` | `Key` | **deathEvent** |
 
+> ### Reference
+> Used by:
+> [`SharedComponentData`](SharedComponentData)
+

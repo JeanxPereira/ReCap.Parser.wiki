@@ -9,3 +9,9 @@
 | `0x10` | `Key` | **model** |
 | `0x20` | `Key` | **animation** |
 
+> ### Reference
+> Used by:
+> [`cDoorDef`](cDoorDef)
+> [`cPressureSwitchDef`](cPressureSwitchDef)
+> [`cSwitchDef`](cSwitchDef)
+

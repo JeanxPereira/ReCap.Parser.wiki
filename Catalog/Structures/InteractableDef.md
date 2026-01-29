@@ -12,3 +12,7 @@
 | `0x40` | `Key` | **optionalInteractEvent** |
 | `0x44` | `Int` | **challengeValue** |
 
+> ### Reference
+> Used by:
+> [`SharedComponentData`](SharedComponentData)
+

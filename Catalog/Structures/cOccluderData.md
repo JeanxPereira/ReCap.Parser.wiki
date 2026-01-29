@@ -10,3 +10,7 @@
 | `0x24` | `Int` | **height** |
 | `0x28` | `Bool` | **active** |
 
+> ### Reference
+> Used by:
+> [`cLabsMarker`](cLabsMarker)
+

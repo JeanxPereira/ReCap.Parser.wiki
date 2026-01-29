@@ -9,3 +9,7 @@
 | `0x04` | `Float` | **yawOverride** |
 | `0x08` | `Float` | **distanceOverride** |
 
+> ### Reference
+> Used by:
+> [`Level`](Level)
+

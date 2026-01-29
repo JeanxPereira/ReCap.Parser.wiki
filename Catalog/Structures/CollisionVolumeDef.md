@@ -11,3 +11,7 @@
 | `0x0C` | `Float` | **boxDepth** |
 | `0x10` | `Float` | **sphereRadius** |
 
+> ### Reference
+> Used by:
+> [`ProjectileDef`](ProjectileDef)
+

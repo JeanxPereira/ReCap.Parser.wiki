@@ -8,7 +8,7 @@
 | `0x0C` | `Key` | **onEnter** |
 | `0x1C` | `Key` | **onExit** |
 | `0x2C` | `Key` | **onStay** |
-| `0x30` | `Nullable` | **events** |
+| `0x30` | `Nullable` [`(TriggerVolumeEvents)`](TriggerVolumeEvents) | **events** |
 | `0x34` | `Bool` | **useGameObjectDimensions** |
 | `0x35` | `Bool` | **isKinematic** |
 | `0x38` | `Enum` [`(TriggerShape)`](TriggerShape) | **shape** |
@@ -28,4 +28,12 @@
 | `0x70` | `Float` | **capsuleHeight** |
 | `0x74` | `Float` | **capsuleRadius** |
 | `0x78` | `Bool` | **serverOnly** |
+
+> ### Reference
+> Used by:
+> [`AudioTriggerDef`](AudioTriggerDef)
+> [`Noun`](Noun)
+> [`SpawnTriggerDef`](SpawnTriggerDef)
+> [`TeleporterDef`](TeleporterDef)
+> [`TriggerVolumeComponentDef`](TriggerVolumeComponentDef)
 

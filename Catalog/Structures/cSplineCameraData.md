@@ -8,3 +8,7 @@
 | `0x00` | [`(cSplineCameraNodeBaseData)`](cSplineCameraNodeBaseData) | **node** |
 | `0x80` | `Float` | **duration** |
 
+> ### Reference
+> Used by:
+> [`cLabsMarker`](cLabsMarker)
+
