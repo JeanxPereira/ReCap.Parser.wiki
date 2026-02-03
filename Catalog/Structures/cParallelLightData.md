@@ -10,8 +10,8 @@
 | `0x28` | `Float` | **specular_lamp_power** |
 | `0x2C` | `Vector3` | **fill_diffuse** |
 | `0x38` | `Vector3` | **fill_diffuse_power** |
-| `0x38` | `Vector3` | **fill_diffuse_power** |
 | `0x3C` | `Vector3` | **fill_specular_power** |
+| `0x38` | `Vector3` | **fill_diffuse_power** |
 | `0x40` | `Bool` | **has_spec** |
 | `0x41` | `Bool` | **enable** |
 | `0x44` | `Enum` [`(cParallelLightData.type)`](cParallelLightData.type) | **type** |

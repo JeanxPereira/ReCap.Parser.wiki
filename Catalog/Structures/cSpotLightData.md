@@ -13,8 +13,8 @@
 | `0x1C` | `Float` | **falloff** |
 | `0x20` | `Float` | **length** |
 | `0x24` | `Float` | **shadow_bias** |
-| `0x32` | `Key` | **frames** |
 | `0x34` | `Key` | **gobo** |
+| `0x32` | `Key` | **frames** |
 | `0x3C` | `Bool` | **has_spec** |
 | `0x3D` | `Bool` | **enable** |
 | `0x3E` | `Bool` | **shadow_caster** |
