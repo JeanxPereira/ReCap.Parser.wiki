@@ -10,7 +10,7 @@
 | `0x0C` | `UInt32` | **rigblockId** |
 | `0x10` | `UInt32` | **suffixId** |
 | `0x18` | `Int` | **avatarLevel** |
-| `0x1C` | `Enum` [`(Unknown)`](Unknown) | **chainProgression** |
+| `0x1C` | `Enum` `(Unknown)` | **chainProgression** |
 
 > ### Reference
 > Used by:

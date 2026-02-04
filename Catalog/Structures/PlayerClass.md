@@ -11,8 +11,8 @@
 | `0x30` | `Key` | **shortNameLocaleKey** |
 | `0x40` | `Key` | **localeTableID** |
 | `0x44` | `Bool` | **homeworld** |
-| `0x48` | `Enum` [`(Unknown)`](Unknown) | **creatureClass** |
-| `0x4C` | `Enum` [`(Unknown)`](Unknown) | **primaryAttribute** |
+| `0x48` | `Enum` [`(PlayerClass.creatureClass)`](PlayerClass.creatureClass) | **creatureClass** |
+| `0x4C` | `Enum` [`(PlayerClass.primaryAttribute)`](PlayerClass.primaryAttribute) | **primaryAttribute** |
 | `0x50` | `Int` | **unlockLevel** |
 | `0x60` | `Key` | **basicAbility** |
 | `0x70` | `Key` | **specialAbility1** |
@@ -29,6 +29,6 @@
 | `0xEC` | `Float` | **weaponMaxDamage** |
 | `0xF8` | `Bool` | **noHands** |
 | `0xF9` | `Bool` | **noFeet** |
-| `0xA4` | `Array` `(Enum)` | **descriptionTag** |
+| `0xA4` | `Array` `Enum` [`(PlayerClass.descriptionTag)`](PlayerClass.descriptionTag) | **descriptionTag** |
 | `0xF0` | `Array` [`(cKeyAsset)`](cKeyAsset) | **editableCharacterPart** |
 

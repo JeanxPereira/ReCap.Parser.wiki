@@ -76,3 +76,7 @@
 | `0x00000046` | **dexterity** |
 | `0x00000047` | **mind** |
 
+> ### Reference
+> Used by:
+> [`PlayerClass`](PlayerClass)
+

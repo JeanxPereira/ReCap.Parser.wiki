@@ -12,3 +12,7 @@
 | `0x00000006` | **victim** |
 | `0x00000007` | **captain** |
 
+> ### Reference
+> Used by:
+> [`NonPlayerClass`](NonPlayerClass)
+

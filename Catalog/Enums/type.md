@@ -9,4 +9,5 @@
 > ### Reference
 > Used by:
 > [`AudioTriggerDef`](AudioTriggerDef)
+> [`cHardpointInfo`](cHardpointInfo)
 

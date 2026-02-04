@@ -13,3 +13,7 @@
 | `0x00000007` | **inventory_identify** |
 | `0x00000008` | **editor_flair_slots** |
 
+> ### Reference
+> Used by:
+> [`UnlockDef`](UnlockDef)
+

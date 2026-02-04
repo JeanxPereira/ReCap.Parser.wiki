@@ -6,17 +6,17 @@
 | Offset | DataType | Name |
 | :-: | :- | :- |
 | `0x00` | `Bool` | **testingOnly** |
-| `0x04` | `Enum` [`(Unknown)`](Unknown) | **creatureType** |
+| `0x04` | `Enum` [`(NonPlayerClass.creatureType)`](NonPlayerClass.creatureType) | **creatureType** |
 | `0x08` | `Asset` | **mpClassEffect** |
 | `0x0C` | `Asset` | **mpClassAttributes** |
 | `0x10` | `cLocalizedAssetString` | **name** |
 | `0x24` | `Int` | **challengeValue** |
-| `0x28` | `Array` `(Enum)` | **dropType** |
+| `0x28` | `Array` `Enum` [`(NonPlayerClass.dropType)`](NonPlayerClass.dropType) | **dropType** |
 | `0x34` | `Float` | **dropDelay** |
 | `0x38` | `Float` | **aggroRange** |
 | `0x3C` | `Float` | **alertRange** |
 | `0x40` | `Float` | **dropAggroRange** |
-| `0x44` | `Enum` [`(Unknown)`](Unknown) | **mNPCType** |
+| `0x44` | `Enum` [`(NonPlayerClass.mNPCType)`](NonPlayerClass.mNPCType) | **mNPCType** |
 | `0x48` | `Int` | **npcRank** |
 | `0x4C` | `Bool` | **targetable** |
 | `0x50` | `cLocalizedAssetString` | **description** |

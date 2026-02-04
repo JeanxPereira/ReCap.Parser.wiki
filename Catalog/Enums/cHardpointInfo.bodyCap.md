@@ -15,3 +15,7 @@
 | `0x74756F6D` | **mouth** |
 | `0x7772636C` | **weapon** |
 
+> ### Reference
+> Used by:
+> [`cHardpointInfo`](cHardpointInfo)
+

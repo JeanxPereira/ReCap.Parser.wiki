@@ -9,3 +9,7 @@
 | `0x00000003` | **red** |
 | `0x00000004` | **green** |
 
+> ### Reference
+> Used by:
+> [`CrystalDef`](CrystalDef)
+

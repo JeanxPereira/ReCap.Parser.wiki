@@ -9,3 +9,7 @@
 | `0x00000008` | **loot** |
 | `0x0000000A` | **dna** |
 
+> ### Reference
+> Used by:
+> [`NonPlayerClass`](NonPlayerClass)
+

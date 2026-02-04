@@ -6,8 +6,8 @@
 | Offset | DataType | Name |
 | :-: | :- | :- |
 | `0x00` | `Key` | **modifier** |
-| `0x10` | `Enum` [`(Unknown)`](Unknown) | **type** |
-| `0x14` | `Enum` [`(Unknown)`](Unknown) | **rarity** |
+| `0x10` | `Enum` [`(CrystalDef.type)`](CrystalDef.type) | **type** |
+| `0x14` | `Enum` [`(CrystalDef.rarity)`](CrystalDef.rarity) | **rarity** |
 
 > ### Reference
 > Used by:

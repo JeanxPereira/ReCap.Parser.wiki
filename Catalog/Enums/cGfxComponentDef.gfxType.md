@@ -11,3 +11,7 @@
 | `0x00000005` | **flor** |
 | `0x00000006` | **labs model** |
 
+> ### Reference
+> Used by:
+> [`cGfxComponentDef`](cGfxComponentDef)
+

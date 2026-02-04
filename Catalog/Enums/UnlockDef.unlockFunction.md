@@ -7,3 +7,7 @@
 | `0x00000001` | **UnlockPveDeck** |
 | `0x00000002` | **UnlockPvpDeck** |
 
+> ### Reference
+> Used by:
+> [`UnlockDef`](UnlockDef)
+

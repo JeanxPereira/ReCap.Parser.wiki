@@ -5,7 +5,7 @@
 ## Structure
 | Offset | DataType | Name |
 | :-: | :- | :- |
-| `0x00` | `Enum` [`(Unknown)`](Unknown) | **cameraMode** |
+| `0x00` | `Enum` [`(EditorPrefs.cameraMode)`](EditorPrefs.cameraMode) | **cameraMode** |
 | `0x04` | `Asset` | **lastLevel** |
 | `0x08` | `Bool` | **lastLevelLoadedSuccessfully** |
 | `0x18` | `CharPtr` | **lastActiveMarkersetString** |
@@ -18,9 +18,9 @@
 | `0x09` | `Bool` | **rotateTool** |
 | `0x10` | `Bool` | **HashFunctionn** |
 | `0x0B` | `Bool` | **scaleTool** |
-| `0x1C` | `Enum` [`(Unknown)`](Unknown) | **transformSpace** |
+| `0x1C` | `Enum` [`(EditorPrefs.transformSpace)`](EditorPrefs.transformSpace) | **transformSpace** |
 | `0x0C` | `Bool` | **useClipboardCopy** |
-| `0x10` | `Enum` [`(Unknown)`](Unknown) | **checkoutProtection** |
+| `0x10` | `Enum` `(Unknown)` | **checkoutProtection** |
 | `0x14` | `Bool` | **newLayerInNewFile** |
 | `0x72` | `Bool` | **randomRotate** |
 | `0x73` | `Bool` | **randomScale** |

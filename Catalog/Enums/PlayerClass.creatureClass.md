@@ -7,3 +7,7 @@
 | `0x00000001` | **Ravager** |
 | `0x00000002` | **Tempest** |
 
+> ### Reference
+> Used by:
+> [`PlayerClass`](PlayerClass)
+

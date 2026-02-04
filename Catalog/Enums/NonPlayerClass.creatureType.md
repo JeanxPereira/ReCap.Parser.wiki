@@ -10,3 +10,7 @@
 | `0x00000004` | **supernatural** |
 | `0x00000005` | **generic** |
 
+> ### Reference
+> Used by:
+> [`NonPlayerClass`](NonPlayerClass)
+
