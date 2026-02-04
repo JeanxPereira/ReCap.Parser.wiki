@@ -1,4 +1,3 @@
-# cDoorDef
 **Size:** `0x18`
 **Count:** `0x1`
 

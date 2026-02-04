@@ -1,4 +1,3 @@
-# SpaceshipTuning
 **Size:** `0x29C`
 **Count:** `0x4D`
 

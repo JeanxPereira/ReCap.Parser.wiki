@@ -1,4 +1,3 @@
-# cInteractableData
 **Size:** `0x34`
 **Count:** `0x3`
 

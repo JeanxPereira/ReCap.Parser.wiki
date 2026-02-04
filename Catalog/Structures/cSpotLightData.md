@@ -1,4 +1,3 @@
-# cSpotLightData
 **Size:** `0x60`
 **Count:** `0x13`
 

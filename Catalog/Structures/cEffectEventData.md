@@ -1,4 +1,3 @@
-# cEffectEventData
 **Size:** `0x40`
 **Count:** `0xD`
 

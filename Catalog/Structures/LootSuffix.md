@@ -1,4 +1,3 @@
-# LootSuffix
 **Size:** `0x248`
 **Count:** `0x57`
 

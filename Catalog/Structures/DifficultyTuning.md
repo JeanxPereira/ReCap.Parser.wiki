@@ -1,4 +1,3 @@
-# DifficultyTuning
 **Size:** `0x48`
 **Count:** `0xB`
 

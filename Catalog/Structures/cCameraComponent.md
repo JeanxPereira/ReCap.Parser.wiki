@@ -1,4 +1,3 @@
-# cCameraComponent
 **Size:** `0x1C`
 **Count:** `0x5`
 

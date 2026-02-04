@@ -1,4 +1,3 @@
-# cWaterSimData
 **Size:** `0xC8`
 **Count:** `0xF`
 

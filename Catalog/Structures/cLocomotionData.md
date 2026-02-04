@@ -1,4 +1,3 @@
-# cLocomotionData
 **Size:** `0x290`
 **Count:** `0x12`
 

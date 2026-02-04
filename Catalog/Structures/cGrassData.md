@@ -1,4 +1,3 @@
-# cGrassData
 **Size:** `0x124`
 **Count:** `0x16`
 

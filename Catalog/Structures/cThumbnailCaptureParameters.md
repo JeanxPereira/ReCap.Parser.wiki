@@ -1,4 +1,3 @@
-# cThumbnailCaptureParameters
 **Size:** `0x6C`
 **Count:** `0xF`
 

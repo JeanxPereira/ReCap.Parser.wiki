@@ -1,4 +1,3 @@
-# cAssetPropertyList
 **Size:** `0x8`
 **Count:** `0x1`
 

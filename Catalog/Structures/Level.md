@@ -1,4 +1,3 @@
-# Level
 **Size:** `0x98`
 **Count:** `0x13`
 

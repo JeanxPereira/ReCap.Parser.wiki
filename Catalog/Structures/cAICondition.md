@@ -1,4 +1,3 @@
-# cAICondition
 **Size:** `0x78`
 **Count:** `0x4`
 

@@ -1,4 +1,3 @@
-# cGambitDefinition
 **Size:** `0x34`
 **Count:** `0x5`
 

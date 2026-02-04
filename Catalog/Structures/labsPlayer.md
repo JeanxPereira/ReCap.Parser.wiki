@@ -1,4 +1,3 @@
-# labsPlayer
 **Size:** `0x14B8`
 **Count:** `0x18`
 

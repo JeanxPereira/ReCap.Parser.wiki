@@ -1,4 +1,3 @@
-# LootData
 **Size:** `0x4`
 **Count:** `0x1`
 

@@ -1,4 +1,3 @@
-# OrbitDef
 **Size:** `0xC`
 **Count:** `0x3`
 

@@ -1,4 +1,3 @@
-# LootPreferences
 **Size:** `0x4BC`
 **Count:** `0x44`
 

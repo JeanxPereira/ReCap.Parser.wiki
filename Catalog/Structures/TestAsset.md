@@ -1,4 +1,3 @@
-# TestAsset
 **Size:** `0x8`
 **Count:** `0x2`
 

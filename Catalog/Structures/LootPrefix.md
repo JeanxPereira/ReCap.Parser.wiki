@@ -1,4 +1,3 @@
-# LootPrefix
 **Size:** `0x234`
 **Count:** `0x54`
 

@@ -1,4 +1,3 @@
-# cMapCameraData
 **Size:** `0x54`
 **Count:** `0x7`
 

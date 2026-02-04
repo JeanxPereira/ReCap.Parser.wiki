@@ -1,4 +1,3 @@
-# MagicNumbers
 **Size:** `0x4C`
 **Count:** `0x13`
 

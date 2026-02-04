@@ -1,4 +1,3 @@
-# CollisionVolumeDef
 **Size:** `0x14`
 **Count:** `0x5`
 

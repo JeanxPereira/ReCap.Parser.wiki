@@ -1,4 +1,3 @@
-# affix
 **Size:** `0x6C`
 **Count:** `0x4`
 

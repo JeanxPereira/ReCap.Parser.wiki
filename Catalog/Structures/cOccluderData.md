@@ -1,4 +1,3 @@
-# cOccluderData
 **Size:** `0x2C`
 **Count:** `0x4`
 

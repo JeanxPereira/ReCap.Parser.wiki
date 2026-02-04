@@ -1,4 +1,3 @@
-# NonPlayerClass
 **Size:** `0x7C`
 **Count:** `0x13`
 

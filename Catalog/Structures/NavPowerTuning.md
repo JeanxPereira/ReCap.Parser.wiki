@@ -1,4 +1,3 @@
-# NavPowerTuning
 **Size:** `0xC`
 **Count:** `0x2`
 

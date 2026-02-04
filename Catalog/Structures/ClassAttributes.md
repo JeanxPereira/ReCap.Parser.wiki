@@ -1,4 +1,3 @@
-# ClassAttributes
 **Size:** `0x58`
 **Count:** `0x16`
 

@@ -1,4 +1,3 @@
-# EditorPrefs
 **Size:** `0x9C`
 **Count:** `0x1A`
 

@@ -1,4 +1,3 @@
-# cAssetProperty
 **Size:** `0xBC`
 **Count:** `0x4`
 

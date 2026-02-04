@@ -1,4 +1,3 @@
-# SharedComponentData
 **Size:** `0x28`
 **Count:** `0xA`
 

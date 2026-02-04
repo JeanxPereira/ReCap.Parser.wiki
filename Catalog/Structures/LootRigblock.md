@@ -1,4 +1,3 @@
-# LootRigblock
 **Size:** `0x8C`
 **Count:** `0xC`
 

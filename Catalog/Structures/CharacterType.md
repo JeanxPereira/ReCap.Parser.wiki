@@ -1,4 +1,3 @@
-# CharacterType
 **Size:** `0x7C`
 **Count:** `0xB`
 

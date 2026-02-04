@@ -1,4 +1,3 @@
-# cGraphicsData
 **Size:** `0x518`
 **Count:** `0x52`
 

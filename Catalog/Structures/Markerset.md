@@ -1,4 +1,3 @@
-# Markerset
 **Size:** `0x28`
 **Count:** `0x4`
 

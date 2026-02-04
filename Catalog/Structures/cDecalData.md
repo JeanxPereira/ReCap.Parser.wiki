@@ -1,4 +1,3 @@
-# cDecalData
 **Size:** `0x10C`
 **Count:** `0x10`
 

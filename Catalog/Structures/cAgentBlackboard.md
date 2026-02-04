@@ -1,4 +1,3 @@
-# cAgentBlackboard
 **Size:** `0x598`
 **Count:** `0x5`
 

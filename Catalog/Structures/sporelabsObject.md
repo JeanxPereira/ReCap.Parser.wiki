@@ -1,4 +1,3 @@
-# sporelabsObject
 **Size:** `0x308`
 **Count:** `0x17`
 

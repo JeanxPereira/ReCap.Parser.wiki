@@ -1,4 +1,3 @@
-# cCombatantData
 **Size:** `0x70`
 **Count:** `0x2`
 

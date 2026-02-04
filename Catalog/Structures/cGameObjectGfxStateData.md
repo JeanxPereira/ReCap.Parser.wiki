@@ -1,4 +1,3 @@
-# cGameObjectGfxStateData
 **Size:** `0x38`
 **Count:** `0x5`
 

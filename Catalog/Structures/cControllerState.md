@@ -1,4 +1,3 @@
-# cControllerState
 **Size:** `0x20`
 **Count:** `0x2`
 

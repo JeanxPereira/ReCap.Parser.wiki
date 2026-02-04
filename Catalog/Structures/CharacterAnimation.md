@@ -1,4 +1,3 @@
-# CharacterAnimation
 **Size:** `0x2A4`
 **Count:** `0x29`
 

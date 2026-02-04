@@ -1,4 +1,3 @@
-# AIDefinition
 **Size:** `0x280`
 **Count:** `0x2`
 

@@ -1,4 +1,3 @@
-# PopupTip
 **Size:** `0x68`
 **Count:** `0x1`
 

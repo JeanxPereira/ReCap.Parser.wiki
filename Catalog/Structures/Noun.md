@@ -1,4 +1,3 @@
-# Noun
 **Size:** `0x1E0`
 **Count:** `0x40`
 

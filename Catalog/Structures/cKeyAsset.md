@@ -1,4 +1,3 @@
-# cKeyAsset
 **Size:** `0x10`
 **Count:** `0x1`
 

@@ -1,4 +1,3 @@
-# ability
 **Size:** `0x1E8`
 **Count:** `0x30`
 

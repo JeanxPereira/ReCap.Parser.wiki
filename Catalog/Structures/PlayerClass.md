@@ -1,4 +1,3 @@
-# PlayerClass
 **Size:** `0x100`
 **Count:** `0x1A`
 

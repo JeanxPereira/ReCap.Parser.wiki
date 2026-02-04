@@ -1,4 +1,3 @@
-# NavMeshLayer
 **Size:** `0x18`
 **Count:** `0x6`
 

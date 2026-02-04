@@ -1,4 +1,3 @@
-# TriggerVolumeDef
 **Size:** `0x88`
 **Count:** `0x17`
 

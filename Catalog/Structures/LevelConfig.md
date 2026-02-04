@@ -1,4 +1,3 @@
-# LevelConfig
 **Size:** `0x28`
 **Count:** `0x5`
 

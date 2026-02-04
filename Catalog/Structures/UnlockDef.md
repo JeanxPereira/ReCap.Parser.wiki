@@ -1,4 +1,3 @@
-# UnlockDef
 **Size:** `0x50`
 **Count:** `0xB`
 

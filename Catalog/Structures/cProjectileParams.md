@@ -1,4 +1,3 @@
-# cProjectileParams
 **Size:** `0x290`
 **Count:** `0xF`
 

@@ -1,4 +1,3 @@
-# cSplineCameraNodeBaseData
 **Size:** `0x80`
 **Count:** `0x8`
 

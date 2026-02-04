@@ -1,4 +1,3 @@
-# ServerEvent
 **Size:** `0x98`
 **Count:** `0x1A`
 

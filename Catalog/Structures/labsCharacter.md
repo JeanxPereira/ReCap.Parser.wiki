@@ -1,4 +1,3 @@
-# labsCharacter
 **Size:** `0x620`
 **Count:** `0x7B`
 

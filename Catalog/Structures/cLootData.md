@@ -1,4 +1,3 @@
-# cLootData
 **Size:** `0x80`
 **Count:** `0xA`
 

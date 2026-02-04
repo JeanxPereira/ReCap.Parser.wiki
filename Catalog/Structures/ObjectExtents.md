@@ -1,4 +1,3 @@
-# ObjectExtents
 **Size:** `0x110`
 **Count:** `0x11`
 
