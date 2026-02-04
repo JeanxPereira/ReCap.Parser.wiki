@@ -1,5 +1,3 @@
-# PlayerClass.primaryAttribute
-
 ## Values
 | Value | Name |
 | :-: | :- |

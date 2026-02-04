@@ -1,5 +1,3 @@
-# targetType
-
 ## Values
 | Value | Name |
 | :-: | :- |

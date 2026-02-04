@@ -1,5 +1,3 @@
-# cVolumeDefShape
-
 ## Values
 | Value | Name |
 | :-: | :- |

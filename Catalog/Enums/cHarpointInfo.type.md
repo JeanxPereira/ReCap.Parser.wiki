@@ -1,5 +1,3 @@
-# cHarpointInfo.type
-
 ## Values
 | Value | Name |
 | :-: | :- |

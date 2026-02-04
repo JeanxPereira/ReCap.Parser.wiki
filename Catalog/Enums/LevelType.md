@@ -1,5 +1,3 @@
-# LevelType
-
 ## Values
 | Value | Name |
 | :-: | :- |

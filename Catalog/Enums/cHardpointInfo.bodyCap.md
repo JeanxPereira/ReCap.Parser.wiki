@@ -1,5 +1,3 @@
-# cHardpointInfo.bodyCap
-
 ## Values
 | Value | Name |
 | :-: | :- |

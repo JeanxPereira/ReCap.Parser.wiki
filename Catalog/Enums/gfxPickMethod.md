@@ -1,5 +1,3 @@
-# gfxPickMethod
-
 ## Values
 | Value | Name |
 | :-: | :- |

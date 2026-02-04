@@ -1,5 +1,3 @@
-# UnlockDef.unlockType
-
 ## Values
 | Value | Name |
 | :-: | :- |

@@ -1,5 +1,3 @@
-# type
-
 ## Values
 | Value | Name |
 | :-: | :- |

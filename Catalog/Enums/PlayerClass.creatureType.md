@@ -1,5 +1,3 @@
-# PlayerClass.creatureType
-
 ## Values
 | Value | Name |
 | :-: | :- |

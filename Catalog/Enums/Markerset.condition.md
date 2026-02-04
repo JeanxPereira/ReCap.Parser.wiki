@@ -1,5 +1,3 @@
-# Markerset.condition
-
 ## Values
 | Value | Name |
 | :-: | :- |

@@ -1,5 +1,3 @@
-# LocomotionType
-
 ## Values
 | Value | Name |
 | :-: | :- |

@@ -1,5 +1,3 @@
-# CrystalDef.type
-
 ## Values
 | Value | Name |
 | :-: | :- |

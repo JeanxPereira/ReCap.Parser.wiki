@@ -1,5 +1,3 @@
-# ProjectileDef.targetType
-
 ## Values
 | Value | Name |
 | :-: | :- |

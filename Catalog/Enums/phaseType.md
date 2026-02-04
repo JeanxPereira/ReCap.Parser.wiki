@@ -1,5 +1,3 @@
-# phaseType
-
 ## Values
 | Value | Name |
 | :-: | :- |

@@ -1,5 +1,3 @@
-# EditorPrefs.cameraMode
-
 ## Values
 | Value | Name |
 | :-: | :- |

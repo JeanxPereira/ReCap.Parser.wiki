@@ -1,5 +1,3 @@
-# triggerActivationType
-
 ## Values
 | Value | Name |
 | :-: | :- |

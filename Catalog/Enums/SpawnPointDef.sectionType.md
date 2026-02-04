@@ -1,5 +1,3 @@
-# SpawnPointDef.sectionType
-
 ## Values
 | Value | Name |
 | :-: | :- |

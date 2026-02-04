@@ -1,5 +1,3 @@
-# cGfxComponentDef.gfxType
-
 ## Values
 | Value | Name |
 | :-: | :- |

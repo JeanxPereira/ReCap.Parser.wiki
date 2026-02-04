@@ -1,5 +1,3 @@
-# cLabsMarker.type
-
 ## Values
 | Value | Name |
 | :-: | :- |

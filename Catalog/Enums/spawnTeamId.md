@@ -1,5 +1,3 @@
-# spawnTeamId
-
 ## Values
 | Value | Name |
 | :-: | :- |

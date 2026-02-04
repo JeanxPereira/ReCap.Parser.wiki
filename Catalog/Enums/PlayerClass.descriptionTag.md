@@ -1,5 +1,3 @@
-# PlayerClass.descriptionTag
-
 ## Values
 | Value | Name |
 | :-: | :- |

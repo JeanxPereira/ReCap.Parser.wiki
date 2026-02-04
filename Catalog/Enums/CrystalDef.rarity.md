@@ -1,5 +1,3 @@
-# CrystalDef.rarity
-
 ## Values
 | Value | Name |
 | :-: | :- |

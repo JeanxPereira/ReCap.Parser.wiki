@@ -1,5 +1,3 @@
-# CollisionShape
-
 ## Values
 | Value | Name |
 | :-: | :- |

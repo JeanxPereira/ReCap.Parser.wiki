@@ -1,5 +1,3 @@
-# TriggerShape
-
 ## Values
 | Value | Name |
 | :-: | :- |

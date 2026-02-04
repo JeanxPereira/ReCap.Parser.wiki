@@ -1,5 +1,3 @@
-# cLabsMarker.shadowed
-
 ## Values
 | Value | Name |
 | :-: | :- |

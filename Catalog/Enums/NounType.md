@@ -1,5 +1,3 @@
-# NounType
-
 ## Values
 | Value | Name |
 | :-: | :- |

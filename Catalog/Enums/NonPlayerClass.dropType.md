@@ -1,5 +1,3 @@
-# NonPlayerClass.dropType
-
 ## Values
 | Value | Name |
 | :-: | :- |

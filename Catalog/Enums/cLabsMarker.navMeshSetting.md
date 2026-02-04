@@ -1,5 +1,3 @@
-# cLabsMarker.navMeshSetting
-
 ## Values
 | Value | Name |
 | :-: | :- |

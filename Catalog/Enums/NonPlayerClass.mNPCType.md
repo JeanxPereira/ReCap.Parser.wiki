@@ -1,5 +1,3 @@
-# NonPlayerClass.mNPCType
-
 ## Values
 | Value | Name |
 | :-: | :- |

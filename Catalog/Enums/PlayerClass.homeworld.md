@@ -1,5 +1,3 @@
-# PlayerClass.homeworld
-
 ## Values
 | Value | Name |
 | :-: | :- |
