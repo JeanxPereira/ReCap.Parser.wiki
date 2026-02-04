@@ -7,3 +7,7 @@
 | :-: | :- | :- |
 | `0x00` | `Key` | **key** |
 
+> ### Reference
+> Used by:
+> [`PlayerClass`](PlayerClass)
+

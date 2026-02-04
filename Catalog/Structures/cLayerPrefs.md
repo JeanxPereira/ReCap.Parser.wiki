@@ -9,3 +9,7 @@
 | `0x04` | `CharPtr` | **locked** |
 | `0x05` | `CharPtr` | **hidden** |
 
+> ### Reference
+> Used by:
+> [`EditorPrefs`](EditorPrefs)
+

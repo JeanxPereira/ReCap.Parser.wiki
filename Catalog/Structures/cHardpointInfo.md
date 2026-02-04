@@ -1,5 +1,5 @@
 # cHardpointInfo
-**Size:** `0x20`
+**Size:** `0x18`
 **Count:** `0x5`
 
 ## Structure
@@ -10,8 +10,4 @@
 | `0x08` | `Vector3` | **localOffset** |
 | `0x14` | `Bool` | **attractor** |
 | `0x15` | `Bool` | **attached** |
-
-> ### Reference
-> Used by:
-> [`cEffectEventData`](cEffectEventData)
 

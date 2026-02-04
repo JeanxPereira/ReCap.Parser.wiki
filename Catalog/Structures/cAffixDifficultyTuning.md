@@ -12,3 +12,7 @@
 | `0x10` | `Int` | **specialMaxAffixes** |
 | `0x14` | `Float` | **specialChanceToSpawn** |
 
+> ### Reference
+> Used by:
+> [`EliteNPCGlobals`](EliteNPCGlobals)
+

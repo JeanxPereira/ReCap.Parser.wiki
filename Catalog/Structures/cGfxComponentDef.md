@@ -8,3 +8,7 @@
 | `0x00` | `Enum` [`(Unknown)`](Unknown) | **gfxType** |
 | `0x10` | `Key` | **gfxKey** |
 
+> ### Reference
+> Used by:
+> [`Gfx`](Gfx)
+

@@ -7,3 +7,7 @@
 | :-: | :- | :- |
 | `0x00` | `CharPtr` | **query** |
 
+> ### Reference
+> Used by:
+> [`EditorPrefs`](EditorPrefs)
+

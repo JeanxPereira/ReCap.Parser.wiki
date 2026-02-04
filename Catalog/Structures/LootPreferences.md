@@ -1,0 +1,76 @@
+# LootPreferences
+**Size:** `0x4BC`
+**Count:** `0x44`
+
+## Structure
+| Offset | DataType | Name |
+| :-: | :- | :- |
+| `0x00` | `Float` | **slotChance_Offense** |
+| `0x04` | `Float` | **slotChance_Defense** |
+| `0x08` | `Float` | **slotChance_Utility** |
+| `0x0C` | `Float` | **slotChance_Weapon** |
+| `0x10` | `Float` | **slotChance_Foot** |
+| `0x14` | `Float` | **slotChance_Hand** |
+| `0x18` | `Float` | **scienceChance_Tech** |
+| `0x1C` | `Float` | **scienceChance_Quantum** |
+| `0x20` | `Float` | **scienceChance_Bio** |
+| `0x24` | `Float` | **scienceChance_Plasma** |
+| `0x28` | `Float` | **scienceChance_Necro** |
+| `0x2C` | `Char` | **npcDropRarityChances_Basic** |
+| `0xAC` | `Char` | **npcDropRarityChances_Uncommon** |
+| `0x12C` | `Char` | **npcDropRarityChances_Rare** |
+| `0x1AC` | `Char` | **npcDropRarityChances_Epic** |
+| `0x22C` | `Int` | **majorLevelMultiplier** |
+| `0x230` | `Int` | **minorLevelMultiplier** |
+| `0x234` | `Int` | **lastMinorLevelBonus** |
+| `0x238` | `Int` | **rarityLevelMultiplier** |
+| `0x22C` | `Float` | **pointValue_BasePoints** |
+| `0x240` | `Char` | **pointValue_ExponentBasesPerItemLevel** |
+| `0x2C0` | `Float` | **pointValue_ExtraStatsBonusFactor** |
+| `0x2C4` | `Int` | **pointCost_Strength** |
+| `0x2C8` | `Int` | **pointCost_Dexterity** |
+| `0x2CC` | `Int` | **pointCost_Mind** |
+| `0x2D0` | `Int` | **pointCost_Health** |
+| `0x2D4` | `Int` | **pointCost_Mana** |
+| `0x2D8` | `Int` | **pointCost_Critical** |
+| `0x2DC` | `Int` | **pointCost_Dodge** |
+| `0x2E0` | `Int` | **pointCost_Deflection** |
+| `0x2E4` | `Int` | **pointCost_PhysicalDamageDecreaseFlat** |
+| `0x2E8` | `Int` | **pointCost_EnergyDamageDecreaseFlat** |
+| `0x2EC` | `Int` | **pointCost_MinWeaponDamage** |
+| `0x2F0` | `Int` | **pointCost_MaxWeaponDamage** |
+| `0x2F4` | `Int` | **pointCost_DirectAttackDamage** |
+| `0x2F8` | `Float` | **basic_StandardDist** |
+| `0x2FC` | `Float` | **basic_SuffixDist** |
+| `0x300` | `Float` | **uncommon_SuffixDist** |
+| `0x304` | `Float` | **uncommon_Prefix1Dist** |
+| `0x2DC` | `Float` | **uncommon_Prefix2Dist** |
+| `0x30C` | `Float` | **uncommon_StandardDist** |
+| `0x310` | `Float` | **rare_SuffixDist** |
+| `0x314` | `Float` | **rare_Prefix1Dist** |
+| `0x318` | `Float` | **rare_Prefix2Dist** |
+| `0x31C` | `Float` | **rare_StandardDist** |
+| `0x2DC` | `Float` | **epic_SuffixDist** |
+| `0x320` | `Float` | **epic_SuffixDist** |
+| `0x324` | `Float` | **epic_Prefix1Dist** |
+| `0x328` | `Float` | **epic_Prefix2Dist** |
+| `0x32C` | `Float` | **epic_StandardDist** |
+| `0x330` | `Float` | **itemCost_Multiplier** |
+| `0x334` | `Float` | **itemCost_LevelPower** |
+| `0x338` | `Int` | **itemCost_RoundingVal** |
+| `0x33C` | `Float` | **baseStatScale_Other** |
+| `0x340` | `Float` | **baseStatScale_Hand** |
+| `0x344` | `Float` | **baseStatScale_HandTwo** |
+| `0x348` | `Float` | **baseStatScale_Feet** |
+| `0x34C` | `Float` | **baseStatScale_FeetTwo** |
+| `0x350` | `Float` | **baseStatScale_Offense** |
+| `0x354` | `Float` | **baseStatScale_Defense** |
+| `0x358` | `Float` | **baseStatScale_Utility** |
+| `0x35C` | `Int` | **minDropLevel_Hands** |
+| `0x360` | `Int` | **minDropLevel_Feet** |
+| `0x364` | `Int` | **minDropLevel_Weapons** |
+| `0x368` | `Int` | **minDropLevel_Offense** |
+| `0x36C` | `Int` | **minDropLevel_Defense** |
+| `0x370` | `Int` | **minDropLevel_Utility** |
+| `0x374` | `Float` | **weaponDamage_Scaler** |
+
