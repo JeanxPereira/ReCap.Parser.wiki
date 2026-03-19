@@ -10,7 +10,7 @@
 | `0x18` | [`(labsCharacter)`](labsCharacter) | **mCharacters** |
 | `0x1278` | `UInt8` | **mPlayerIndex** |
 | `0x12DC` | `UInt8` | **mTeam** |
-| `0x1280` | `UInt8` | **mPlayerOnlineId** |
+| `0x1280` | `UInt64` | **mPlayerOnlineId** |
 | `0x04` | `UInt32` | **mStatus** |
 | `0x08` | `Float` | **mStatusProgress** |
 | `0x12E0` | `ObjId` | **mCurrentCreatureId** |
