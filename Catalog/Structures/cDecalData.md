@@ -5,7 +5,7 @@
 | Offset | DataType | Name |
 | :-: | :- | :- |
 | `0x00` | `Vector3` | **size** |
-| `0x0C` | `CharPtr` | **material** |
+| `0x0C` | `Char` | **material** |
 | `0x4C` | `Int` | **layer** |
 | `0x50` | `Char` | **diffuse** |
 | `0x90` | `Char` | **normal** |

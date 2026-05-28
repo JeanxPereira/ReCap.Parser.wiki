@@ -4,7 +4,7 @@
 ## Structure
 | Offset | DataType | Name |
 | :-: | :- | :- |
-| `0x00` | `UInt32` | **animator** |
+| `0x00` | `CharPtr` | **animator** |
 
 > ### Reference
 > Used by:
