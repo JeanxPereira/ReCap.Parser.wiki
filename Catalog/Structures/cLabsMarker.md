@@ -35,7 +35,7 @@
 | `0x8C` | `Nullable` [`(cMapCameraData)`](cMapCameraData) | **mapCameraData** |
 | `0x90` | `Nullable` [`(cOccluderData)`](cOccluderData) | **occluderData** |
 | `0x94` | `Nullable` [`(cSplineCameraData)`](cSplineCameraData) | **splineCameraData** |
-| `0x98` | `Nullable` [`(cSplineCameraNodeData)`](cSplineCameraNodeData) | **splineCameraNodeData** |
+| `0x98` | `Nullable` [`(cSplineCameraNodeBaseData)`](cSplineCameraNodeBaseData) | **splineCameraNodeData** |
 | `0x58` | `Nullable` [`(cVolumeDef)`](cVolumeDef) | **volumeDef** |
 | `0x50` | `Bool` | **ignoreOnXBox** |
 | `0x51` | `Bool` | **ignoreOnMinSpec** |

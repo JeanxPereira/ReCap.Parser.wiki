@@ -7,3 +7,7 @@
 | `0x00` | `Asset` | **mLabsCrystal.crystalNoun** |
 | `0x04` | `UInt16` | **mLabsCrystal.level** |
 
+> ### Reference
+> Used by:
+> [`labsPlayer`](labsPlayer)
+

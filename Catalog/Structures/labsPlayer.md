@@ -17,7 +17,7 @@
 | `0x12E4` | `Float` | **mEnergyPoints** |
 | `0x12EC` | `Bool` | **mbIsCharged** |
 | `0x12F0` | `Int` | **mDNA** |
-| `0x133C` | [`(cPlayerCrystal)`](cPlayerCrystal) | **mCrystals** |
+| `0x133C` | [`(labsCrystal)`](labsCrystal) | **mCrystals** |
 | `0x13CC` | `Bool` | **mCrystalBonuses** |
 | `0x12FC` | `UInt32` | **mAvatarLevel** |
 | `0x12F8` | `Float` | **mAvatarXP** |

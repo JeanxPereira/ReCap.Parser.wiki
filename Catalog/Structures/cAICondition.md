@@ -7,5 +7,5 @@
 | `0x00` | `Int` | **conditionType** |
 | `0x04` | `Char` | **namespace** |
 | `0x54` | `Char` | **name** |
-| `0x68` | `AssetPropertyVector` | **properties** |
+| `0x68` | `Array` [`(cAssetProperty)`](cAssetProperty) | **properties** |
 

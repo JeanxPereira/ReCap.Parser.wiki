@@ -6,3 +6,7 @@
 | :-: | :- | :- |
 | `0x00` | `Array` [`(cAssetProperty)`](cAssetProperty) | **mpAssetProperties** |
 
+> ### Reference
+> Used by:
+> [`Condition`](Condition)
+
