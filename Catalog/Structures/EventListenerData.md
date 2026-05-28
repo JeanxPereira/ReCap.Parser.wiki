@@ -4,7 +4,7 @@
 ## Structure
 | Offset | DataType | Name |
 | :-: | :- | :- |
-| `0x00` | `Key` | **event** |
+| `0x0C` | `Key` | **event** |
 | `0x1C` | `Key` | **callback** |
 | `0x24` | `CharPtr` | **luaCallback** |
 
