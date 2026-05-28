@@ -1,6 +1,6 @@
 <h3>
   <img
-    src="https://raw.githubusercontent.com/JeanxPereira/ReCap.Parser/refs/heads/main/.github/icon.png"
+    src="https://raw.githubusercontent.com/JeanxPereira/AssetData.Parser/refs/heads/main/.github/icon.png"
     width="32"
     align="center"
   />
@@ -8,7 +8,15 @@
 </h3>
 
 ## Base
-* **[Home](https://github.com/JeanxPereira/ReCap.Parser/wiki/Home )**
+* **[[Home]]**
+* [[Getting Started]]
+
+## Guides
+* [[Asset System]]
+* [[Binary Format]]
+* [[Parser Architecture]]
+* [[Adding a Format]]
+* [[Catalog Reference]]
 
 ## Catalog Assets
   <details>
@@ -192,3 +200,4 @@
   * [[UnlockDef.unlockFunction]]
   * [[UnlockDef.unlockType]]
   </details>
+
